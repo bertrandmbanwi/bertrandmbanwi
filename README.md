@@ -68,6 +68,12 @@ Right now, I'm focused on:
 
 ### Featured Work
 
+#### Platform Engineering
+
+**[Just-in-Time GitHub Actions Runners](https://github.com/bertrandmbanwi/bertrandmbanwi/tree/main/just-in-time-runners)** · Azure · Terraform · Python
+
+I built a single-job runner platform around one operational question. When GitHub removes a runner, how do we prove Azure stopped hosting it? Explore the [architecture and recovery case study](https://github.com/bertrandmbanwi/bertrandmbanwi/tree/main/just-in-time-runners#when-setup-expired) or [run the local demo](https://github.com/bertrandmbanwi/bertrandmbanwi/tree/main/just-in-time-runners#run-it-locally).
+
 #### Open Source
 
 | Project | What It Does |

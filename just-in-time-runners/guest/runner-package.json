@@ -1,0 +1,9 @@
+{
+  "version": "2.338.2",
+  "platform": "linux-x64",
+  "url": "https://github.com/actions/runner/releases/download/v2.338.2/actions-runner-linux-x64-2.338.2.tar.gz",
+  "sha256": "baebf204307bac6193480852732f0aba2ae97b6c5597c244f4d5558390147c40",
+  "bytes": 228071396,
+  "verified_metadata_at": "2026-11-11",
+  "live_use_approved": false
+}
